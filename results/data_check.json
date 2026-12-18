@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-18T21:42:14",
+  "data_dir": "D:\\Project\\NEU_DET_project\\NEU surface defect database",
+  "status": "ok",
+  "summary": {
+    "total_images": 1800,
+    "expected_total": 1800,
+    "class_balance_ok": true,
+    "xml_annotations_available": false,
+    "roi_ablation_ready": false
+  },
+  "per_prefix": {
+    "Cr": 300,
+    "In": 300,
+    "PS": 300,
+    "Pa": 300,
+    "RS": 300,
+    "Sc": 300
+  },
+  "per_class": {
+    "crazing": 300,
+    "inclusion": 300,
+    "patches": 300,
+    "pitted_surface": 300,
+    "rolled-in_scale": 300,
+    "scratches": 300
+  },
+  "dimensions": {
+    "200x200": 1800
+  },
+  "color_depth": {
+    "8bit-gray/palette": 1800
+  },
+  "duplicate_groups": [
+    [
+      "Pa_101.bmp",
+      "Pa_105.bmp"
+    ]
+  ],
+  "duplicate_group_count": 1,
+  "xml": {
+    "count": 0,
+    "object_class_counts": {},
+    "boxes_per_image": {},
+    "bad_boxes": [],
+    "size_mismatch": []
+  },
+  "unrecognized_image_names": [],
+  "unreadable_images": [],
+  "other_non_image_files": [
+    "Thumbs.db"
+  ],
+  "warnings": [
+    "未发现 VOC XML 标注，ROI 裁剪消融实验无法进行（整图分类不受影响）",
+    "发现 1 组 MD5 重复图片，划分时需按同源处理"
+  ]
+}

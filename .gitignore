@@ -1,0 +1,25 @@
+# 原始数据与模型权重不进仓库
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/.gitkeep
+
+# 密钥
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
