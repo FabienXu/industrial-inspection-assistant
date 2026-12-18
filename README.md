@@ -66,6 +66,22 @@ API Key 只写在本地 `.env`（参考 `.env.example`），不要提交。
 - 官网图片库**不带标注**，但已从 Zenodo（records/21867307）导入同源 VOC XML 标注：抽样像素对比 MAE < 2，确认与本地 BMP 是同一批图、序号一一对应。1800 个 XML 按前缀重命名后存于 `data/annotations/`（`crazing_1.xml` → `Cr_1.xml`），全量校验 1800/1800 配对、0 尺寸不符、0 异常框。**ROI 消融可做**。
 - 发现 1 组完全重复图：`Pa_101.bmp` 与 `Pa_105.bmp`（MD5 相同，标注略有差别），划分时须绑在同一子集。
 
+## Day 2：数据划分
+
+```bash
+python src/data/split.py --data-dir "../NEU surface defect database"   # seed=42，可 --seed 改
+# 输出 data/processed/{split,train,val,test}.csv + results/split_report.json
+```
+
+分层 8:1:1、固定种子、MD5 重复图按同源绑在同一子集。实测结果：
+
+| 类别 | train | val | test |
+| --- | --- | --- | --- |
+| 6 类各 | 240 | 30 | 30 |
+| 合计 | 1440 | 180 | 180 |
+
+`Pa_101/Pa_105`（MD5 相同）绑在 train，避免泄漏。CSV 里路径统一为相对项目根，换机器不改代码。所有后续实验只读这几个 CSV，保证划分一致。
+
 ## Day 1：数据体检
 
 ```bash
@@ -94,13 +110,14 @@ python src/data/prepare_annotations.py --zip "<Zenodo NEU-DET.zip>" --image-dir 
 
 | 负责方 | 内容 |
 | --- | --- |
-| WorkBuddy | 目录脚手架、环境命令、数据体检、可视化出图、文档清洗、FAISS/检索样板、API 封装、Streamlit、README、报错修复 |
-| 用户 | 数据划分、训练与调参、评测脚本、黄金测试集、Prompt 模板、消融设计与结论 |
+| WorkBuddy（主导） | 数据划分、训练与调参、评测脚本、Prompt 模板、消融设计、脚手架、可视化、检索/API 封装、Streamlit、README、报错修复 |
+| 用户（审核） | 核对黄金测试集、提供 LLM API key、看懂关键原理（面试要讲） |
 
 ## 进度
 
-- [x] Day 1 脚手架 + 数据体检脚本（待数据到位后运行确认）
-- [ ] Day 2 数据划分与整图训练基线
+- [x] Day 1 脚手架 + 数据体检脚本 + XML 标注导入（1800 配对）
+- [x] Day 2 数据划分（1440/180/180，重复图绑 train）；环境搭建（GPU 实测可用）
+- [ ] Day 2 整图训练基线（ResNet18）
 - [ ] Day 3 ROI 消融 + 混淆矩阵/每类 F1
 - [ ] Day 4 SOP 知识库与检索（BM25 / FAISS / 混合）
 - [ ] Day 5 LLM API 封装 + JSON 输出 + 人工复核规则

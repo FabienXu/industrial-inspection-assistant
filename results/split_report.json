@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-18T22:34:49",
+  "seed": 42,
+  "data_dir": "D:\\Project\\NEU_DET_project\\NEU surface defect database",
+  "ann_dir": "D:\\Project\\NEU_DET_project\\industrial-inspection-assistant\\data\\annotations",
+  "total_images": 1800,
+  "total_groups": 1799,
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "per_class_split": {
+    "crazing": {
+      "train": 240,
+      "val": 30,
+      "test": 30
+    },
+    "inclusion": {
+      "train": 240,
+      "val": 30,
+      "test": 30
+    },
+    "patches": {
+      "train": 240,
+      "val": 30,
+      "test": 30
+    },
+    "pitted_surface": {
+      "train": 240,
+      "val": 30,
+      "test": 30
+    },
+    "rolled-in_scale": {
+      "train": 240,
+      "val": 30,
+      "test": 30
+    },
+    "scratches": {
+      "train": 240,
+      "val": 30,
+      "test": 30
+    }
+  },
+  "split_total": {
+    "train": 1440,
+    "val": 180,
+    "test": 180
+  },
+  "duplicate_groups_kept_together": [
+    {
+      "images": [
+        "Pa_101.bmp",
+        "Pa_105.bmp"
+      ],
+      "split": "train",
+      "class": "patches"
+    }
+  ],
+  "xml_missing": 0,
+  "outputs": [
+    "data/processed/split.csv",
+    "data/processed/train.csv",
+    "data/processed/val.csv",
+    "data/processed/test.csv"
+  ]
+}
