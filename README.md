@@ -58,7 +58,7 @@ API Key 只写在本地 `.env`（参考 `.env.example`），不要提交。
 
 ## 数据实际情况（2026-12-18 体检确认）
 
-数据在外部路径 `D:\Project\NEU_DET_project\NEU surface defect database`，用 `--data-dir` 直接读，不复制进工作区。
+项目根目录是 `industrial-inspection-assistant/`，数据文件夹在它的**上一级** `../NEU surface defect database/`，用 `--data-dir` 直接读，不复制进工作区。这样换机器/换盘符不用改代码。
 
 - 官网图片库把 6 类**平铺在一个文件夹**，靠文件名前缀区分，格式是 200×200 8bit 灰度 BMP：
   `Cr`=crazing、`In`=inclusion、`Pa`=patches、`PS`=pitted_surface、`RS`=rolled-in_scale、`Sc`=scratches
@@ -69,7 +69,7 @@ API Key 只写在本地 `.env`（参考 `.env.example`），不要提交。
 ## Day 1：数据体检
 
 ```bash
-python src/data/inspect_dataset.py --data-dir "D:/Project/NEU_DET_project/NEU surface defect database"
+python src/data/inspect_dataset.py --data-dir "../NEU surface defect database"
 # 结果写入 results/data_check.json
 ```
 
