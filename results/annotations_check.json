@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-12-18T22:28:13",
-  "source_zip": "C:\\Users\\Fabien\\AppData\\Local\\Temp\\neu-annot\\NEU-DET.zip",
-  "xml_dir": "D:\\Project\\NEU_DET_project\\industrial-inspection-assistant\\data\\annotations",
-  "image_dir": "D:\\Project\\NEU_DET_project\\industrial-inspection-assistant\\..\\NEU surface defect database",
+  "source_zip": "<local temp>/NEU-DET.zip",
+  "xml_dir": "data/annotations",
+  "image_dir": "../NEU surface defect database",
   "status": "ok",
   "summary": {
     "xml_written": 1800,

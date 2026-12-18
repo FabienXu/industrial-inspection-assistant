@@ -1,7 +1,7 @@
 """对照实验：ResNet18 从零训练（不用 ImageNet 预训练），与 train.py 的迁移学习做对比。
 
 控制变量：除"是否加载预训练权重"外，样本/划分/seed/轮数/lr/增强/模型结构全一致。
-用于量化迁移学习的增益（简历里"调优前后对比"的硬指标）。
+用于量化迁移学习的增益。
 
 输出：models/resnet18_scratch.pt, results/train_scratch.json, results/cm_scratch.png,
       results/ablation_pretrain.json
