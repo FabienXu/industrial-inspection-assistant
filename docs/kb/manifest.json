@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-18T23:09:21",
+  "total": 27,
+  "note": "合成 SOP，仅供检索与引用链路演示，不作为现场维修依据",
+  "by_class": {
+    "crazing": 4,
+    "inclusion": 4,
+    "patches": 4,
+    "pitted_surface": 3,
+    "rolled-in_scale": 3,
+    "scratches": 4,
+    "general": 5
+  },
+  "clauses": [
+    {
+      "code": "KB-001",
+      "class": "crazing",
+      "title": "连铸裂纹的成因与判定"
+    },
+    {
+      "code": "KB-002",
+      "class": "crazing",
+      "title": "轧制裂纹的在线识别"
+    },
+    {
+      "code": "KB-003",
+      "class": "crazing",
+      "title": "热处理裂纹排查"
+    },
+    {
+      "code": "KB-004",
+      "class": "crazing",
+      "title": "裂纹缺陷的复检与判级"
+    },
+    {
+      "code": "KB-005",
+      "class": "inclusion",
+      "title": "非金属夹杂物的来源"
+    },
+    {
+      "code": "KB-006",
+      "class": "inclusion",
+      "title": "夹杂与划痕的区分"
+    },
+    {
+      "code": "KB-007",
+      "class": "inclusion",
+      "title": "夹杂缺陷的清理与预防"
+    },
+    {
+      "code": "KB-008",
+      "class": "inclusion",
+      "title": "卷渣型夹杂的专项排查"
+    },
+    {
+      "code": "KB-009",
+      "class": "patches",
+      "title": "氧化铁皮压入斑块"
+    },
+    {
+      "code": "KB-010",
+      "class": "patches",
+      "title": "锈蚀斑块的成因"
+    },
+    {
+      "code": "KB-011",
+      "class": "patches",
+      "title": "斑块类缺陷的分级处理"
+    },
+    {
+      "code": "KB-012",
+      "class": "patches",
+      "title": "轧辊印迹斑块的排查"
+    },
+    {
+      "code": "KB-013",
+      "class": "pitted_surface",
+      "title": "点蚀的成因机理"
+    },
+    {
+      "code": "KB-014",
+      "class": "pitted_surface",
+      "title": "酸洗过度点蚀排查"
+    },
+    {
+      "code": "KB-015",
+      "class": "pitted_surface",
+      "title": "点蚀与 rolled-in_scale 的区分"
+    },
+    {
+      "code": "KB-016",
+      "class": "rolled-in_scale",
+      "title": "氧化铁皮压入机理"
+    },
+    {
+      "code": "KB-017",
+      "class": "rolled-in_scale",
+      "title": "除鳞系统故障排查"
+    },
+    {
+      "code": "KB-018",
+      "class": "rolled-in_scale",
+      "title": "氧化皮压入的批量追溯"
+    },
+    {
+      "code": "KB-019",
+      "class": "scratches",
+      "title": "机械划痕的来源"
+    },
+    {
+      "code": "KB-020",
+      "class": "scratches",
+      "title": "划痕方向的工序定位"
+    },
+    {
+      "code": "KB-021",
+      "class": "scratches",
+      "title": "划痕与裂纹的区分要点"
+    },
+    {
+      "code": "KB-022",
+      "class": "scratches",
+      "title": "划痕的在线防护"
+    },
+    {
+      "code": "KB-023",
+      "class": "general",
+      "title": "表面缺陷检测通用流程"
+    },
+    {
+      "code": "KB-024",
+      "class": "general",
+      "title": "缺陷分级与判废原则"
+    },
+    {
+      "code": "KB-025",
+      "class": "general",
+      "title": "低置信度结果的转人工规则"
+    },
+    {
+      "code": "KB-026",
+      "class": "general",
+      "title": "缺陷数据台账与追溯"
+    },
+    {
+      "code": "KB-027",
+      "class": "general",
+      "title": "检测设备的日常点检"
+    }
+  ]
+}
