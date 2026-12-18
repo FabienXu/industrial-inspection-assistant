@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-18T22:44:51",
+  "model": "resnet18_imagenet1k_v1_fc6",
+  "device": "cuda",
+  "use_amp": true,
+  "args": {
+    "epochs": 10,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "device": "auto"
+  },
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.875,
+  "test_accuracy": 0.8833,
+  "test_macro_f1": 0.8694,
+  "per_class_f1": {
+    "crazing": 0.75,
+    "inclusion": 0.9836,
+    "patches": 1.0,
+    "pitted_surface": 0.9831,
+    "rolled-in_scale": 1.0,
+    "scratches": 0.5
+  },
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      29,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      30,
+      0
+    ],
+    [
+      20,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3241,
+      "val_acc": 0.8778,
+      "val_macro_f1": 0.8639,
+      "lr": 9.8e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.033,
+      "val_acc": 0.8833,
+      "val_macro_f1": 0.8696,
+      "lr": 9e-05
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0253,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 7.9e-05
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.013,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 6.5e-05
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0112,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 5e-05
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0058,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 3.5e-05
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0047,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 2.1e-05
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0061,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 1e-05
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0023,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 2e-06
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0028,
+      "val_acc": 0.8889,
+      "val_macro_f1": 0.875,
+      "lr": 0.0
+    }
+  ],
+  "duration_sec": 391.6,
+  "artifacts": {
+    "checkpoint": "models/resnet18_full.pt",
+    "confusion_matrix": "results/cm_full.png"
+  }
+}

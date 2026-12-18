@@ -117,7 +117,7 @@ python src/data/prepare_annotations.py --zip "<Zenodo NEU-DET.zip>" --image-dir 
 
 - [x] Day 1 脚手架 + 数据体检脚本 + XML 标注导入（1800 配对）
 - [x] Day 2 数据划分（1440/180/180，重复图绑 train）；环境搭建（GPU 实测可用）
-- [ ] Day 2 整图训练基线（ResNet18）
+- [x] Day 2 整图训练基线 ResNet18（test acc 88.3% / macro-F1 86.9%，10 轮，best epoch 3）
 - [ ] Day 3 ROI 消融 + 混淆矩阵/每类 F1
 - [ ] Day 4 SOP 知识库与检索（BM25 / FAISS / 混合）
 - [ ] Day 5 LLM API 封装 + JSON 输出 + 人工复核规则
