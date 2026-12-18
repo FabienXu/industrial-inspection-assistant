@@ -30,19 +30,20 @@ industrial-inspection-assistant/   # 本工作区即项目根目录
 
 ## 环境与安装
 
-本机：**Windows + GTX 1650（4GB）+ Miniconda + VS Code**。有独显就走单卡训练，ResNet18 + 224×224 在 4GB 显存下 batch 16~32 可跑。Day 1 体检脚本只用标准库，任何环境都能跑。
+本机：**Windows + GTX 1650（4GB）+ Miniconda + VS Code**，驱动 576.02 / CUDA 12.9。已建好专用环境：
 
 ```bash
-# 用 Miniconda 建独立环境，别污染 base
-conda create -n neu-inspect python=3.10 -y
+conda create -n neu-inspect python=3.11 -y        # 已执行
 conda activate neu-inspect
+# 解释器路径（VS Code 里选这个）:
+# C:\Users\Fabien\.conda\envs\neu-inspect\python.exe
+```
 
-# GPU 版 torch：按驱动支持的 CUDA 版本二选一（驱动较新选 cu121，保守选 cu118）
-python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
-# python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+torch 用 CUDA 版（GTX 1650 为 Turing sm_75，cu121 轮子兼容）：
 
-# 校验：应输出 True 和 GTX 1650
-python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
+```bash
+python -m pip install torch==2.5.1+cu121 torchvision==0.20.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0))"   # 应为 True / GTX 1650
 
 # 其余基础依赖
 python -m pip install timm scikit-learn pandas numpy pillow opencv-python matplotlib tqdm pyyaml
@@ -51,7 +52,7 @@ python -m pip install timm scikit-learn pandas numpy pillow opencv-python matplo
 python -m pip install faiss-cpu rank-bm25 sentence-transformers openai streamlit pypdf beautifulsoup4 requests jieba
 ```
 
-> 纯 CPU 兜底：若 `torch.cuda.is_available()` 为 False，把 torch 安装源换成 `https://download.pytorch.org/whl/cpu`。所有训练/检索脚本统一写 `device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')`，两套环境都能跑。GTX 1650 若驱动过旧不支持 cu121，选 cu118 或先更新驱动。
+> 纯 CPU 兜底：若 `torch.cuda.is_available()` 为 False，把 torch 安装源换成 `https://download.pytorch.org/whl/cpu`。所有训练/检索脚本统一写 `device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')`，两套环境都能跑。
 
 API Key 只写在本地 `.env`（参考 `.env.example`），不要提交。
 
