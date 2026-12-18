@@ -63,8 +63,8 @@ API Key 只写在本地 `.env`（参考 `.env.example`），不要提交。
 - 官网图片库把 6 类**平铺在一个文件夹**，靠文件名前缀区分，格式是 200×200 8bit 灰度 BMP：
   `Cr`=crazing、`In`=inclusion、`Pa`=patches、`PS`=pitted_surface、`RS`=rolled-in_scale、`Sc`=scratches
 - 6 类各 300 张，共 1800 张 —— **数据完整**。
-- **没有 VOC XML 标注**。因此「XML 框裁剪 ROI 再分类」的消融实验暂缓；整图分类不受影响。若后续要做消融，需另外获取标注文件。
-- 发现 1 组完全重复图：`Pa_101.bmp` 与 `Pa_105.bmp`（MD5 相同）。
+- 官网图片库**不带标注**，但已从 Zenodo（records/21867307）导入同源 VOC XML 标注：抽样像素对比 MAE < 2，确认与本地 BMP 是同一批图、序号一一对应。1800 个 XML 按前缀重命名后存于 `data/annotations/`（`crazing_1.xml` → `Cr_1.xml`），全量校验 1800/1800 配对、0 尺寸不符、0 异常框。**ROI 消融可做**。
+- 发现 1 组完全重复图：`Pa_101.bmp` 与 `Pa_105.bmp`（MD5 相同，标注略有差别），划分时须绑在同一子集。
 
 ## Day 1：数据体检
 
@@ -74,6 +74,15 @@ python src/data/inspect_dataset.py --data-dir "../NEU surface defect database"
 ```
 
 零第三方依赖，只解析文件头 + 按前缀分类。检查项：图片总数、每类张数、尺寸分布、灰度/位深、MD5 重复图、XML 是否存在、异常文件名。
+
+### 标注导入与校验
+
+```bash
+python src/data/prepare_annotations.py --zip "<Zenodo NEU-DET.zip>" --image-dir "../NEU surface defect database" --out-dir data/annotations
+# 结果写入 results/annotations_check.json
+```
+
+从 Zenodo 的 VOC XML 按前缀重命名导入 `data/annotations/`，全量校验配对/尺寸/异常框。结果：1800/1800 配对，0 异常，ROI 消融可做。
 
 ## 已知注意事项
 

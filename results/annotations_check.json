@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-18T22:28:13",
+  "source_zip": "C:\\Users\\Fabien\\AppData\\Local\\Temp\\neu-annot\\NEU-DET.zip",
+  "xml_dir": "D:\\Project\\NEU_DET_project\\industrial-inspection-assistant\\data\\annotations",
+  "image_dir": "D:\\Project\\NEU_DET_project\\industrial-inspection-assistant\\..\\NEU surface defect database",
+  "status": "ok",
+  "summary": {
+    "xml_written": 1800,
+    "xml_files": 1800,
+    "bmp_files": 1800,
+    "pairs_matched": 1800,
+    "roi_ablation_ready": true,
+    "total_valid_boxes": 4189
+  },
+  "object_class_counts": {
+    "crazing": 689,
+    "inclusion": 1011,
+    "patches": 881,
+    "pitted_surface": 432,
+    "rolled-in_scale": 628,
+    "scratches": 548
+  },
+  "boxes_per_image": {
+    "min": 1,
+    "max": 9,
+    "avg": 2.33
+  },
+  "missing_xml": [],
+  "extra_xml": [],
+  "size_mismatch": [],
+  "bad_boxes": [],
+  "parse_errors": [],
+  "skipped_zip_entries": [],
+  "rename_sample": [
+    {
+      "src": "crazing_1.xml",
+      "dst": "Cr_1.xml"
+    },
+    {
+      "src": "crazing_10.xml",
+      "dst": "Cr_10.xml"
+    },
+    {
+      "src": "crazing_100.xml",
+      "dst": "Cr_100.xml"
+    },
+    {
+      "src": "crazing_101.xml",
+      "dst": "Cr_101.xml"
+    },
+    {
+      "src": "crazing_102.xml",
+      "dst": "Cr_102.xml"
+    }
+  ]
+}
