@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-18T22:57:02",
+  "model": "resnet18_imagenet1k_v1_fc6_roi_largest_box",
+  "roi_strategy": "largest bbox per image + 15% context padding, resize 224",
+  "device": "cuda",
+  "args": {
+    "epochs": 10,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "device": "auto"
+  },
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.8701,
+  "test_accuracy": 0.8833,
+  "test_macro_f1": 0.8701,
+  "per_class_f1": {
+    "crazing": 0.75,
+    "inclusion": 0.9831,
+    "patches": 1.0,
+    "pitted_surface": 1.0,
+    "rolled-in_scale": 1.0,
+    "scratches": 0.4878
+  },
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      29,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      30,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      30,
+      0
+    ],
+    [
+      20,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "fallback_full_image_count": 0
+}

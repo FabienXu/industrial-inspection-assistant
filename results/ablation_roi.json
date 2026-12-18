@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-18T22:57:02",
+  "control_variables": "样本数/划分/seed/轮数/lr/增强/模型 全一致，唯一变量=输入区域",
+  "roi_strategy": "largest bbox per image + 15% context padding, resize 224",
+  "full_image": {
+    "test_accuracy": 0.8833,
+    "test_macro_f1": 0.8694,
+    "per_class_f1": {
+      "crazing": 0.75,
+      "inclusion": 0.9836,
+      "patches": 1.0,
+      "pitted_surface": 0.9831,
+      "rolled-in_scale": 1.0,
+      "scratches": 0.5
+    }
+  },
+  "roi": {
+    "test_accuracy": 0.8833,
+    "test_macro_f1": 0.8701,
+    "per_class_f1": {
+      "crazing": 0.75,
+      "inclusion": 0.9831,
+      "patches": 1.0,
+      "pitted_surface": 1.0,
+      "rolled-in_scale": 1.0,
+      "scratches": 0.4878
+    }
+  },
+  "delta_macro_f1": 0.0007,
+  "delta_accuracy": 0.0,
+  "per_class_delta_f1": {
+    "crazing": 0.0,
+    "inclusion": -0.0005,
+    "patches": 0.0,
+    "pitted_surface": 0.0169,
+    "rolled-in_scale": 0.0,
+    "scratches": -0.0122
+  }
+}

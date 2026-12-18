@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-18T23:04:19",
+  "model": "resnet18_from_scratch_fc6",
+  "device": "cuda",
+  "best_epoch": 10,
+  "test_accuracy": 0.8611,
+  "test_macro_f1": 0.8483,
+  "per_class_f1": {
+    "crazing": 0.7407,
+    "inclusion": 0.9375,
+    "patches": 0.9831,
+    "pitted_surface": 0.9286,
+    "rolled-in_scale": 1.0,
+    "scratches": 0.5
+  },
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      29,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      26,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      30,
+      0
+    ],
+    [
+      20,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "duration_sec": 393.8
+}

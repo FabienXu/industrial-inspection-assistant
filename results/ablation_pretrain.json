@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-18T23:04:19",
+  "control_variables": "样本/划分/seed/轮数/lr/增强/模型结构全一致，唯一变量=是否用 ImageNet 预训练",
+  "from_scratch": {
+    "test_accuracy": 0.8611,
+    "test_macro_f1": 0.8483
+  },
+  "pretrained": {
+    "test_accuracy": 0.8833,
+    "test_macro_f1": 0.8694
+  },
+  "delta_accuracy": 0.0222,
+  "delta_macro_f1": 0.0211
+}
